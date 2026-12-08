@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MUSIC PLAYER -->
+    <div style="
+        text-align: center;
+        padding: 20px;
+        background-color: #fff0f3;
+        border-bottom: 2px dashed #d5a0ad;
+    ">
+
+        <audio id="myMusic" loop>
+            <source src="Olivia Rodrigo - honeybee (Lyrics).mp3" type="audio/mpeg">
+        </audio>
+
+        <button onclick="
+            var music = document.getElementById('myMusic');
+            if (music.paused) {
+                music.play();
+                this.innerHTML = '♡ PAUSE MUSIC ♡';
+            } else {
+                music.pause();
+                this.innerHTML = '♡ PLAY MUSIC ♡';
+            }
+        " style="
+            background-color: #914e63;
+            color: white;
+            border: 2px solid #e8bfc9;
+            border-radius: 20px;
+            padding: 12px 30px;
+            font-family: Georgia, serif;
+            font-size: 15px;
+            cursor: pointer;
+        ">
+            ♡ PLAY MUSIC ♡
+        </button>
+
+        <p style="color: #914e63; font-style: italic;">
+            Enjoy the music while exploring my memories ♡
+        </p>
+
+    </div>
+
+
+    <!-- HEADER -->
+    <header>
+        <h2>𝒩𝓊𝓇 ℐ𝓏𝓏𝒶𝒽 𝒜𝓉𝒽𝒾𝓇𝒶𝒽</h2>
+        <p>My Personal Portfolio</p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1>♡ MY GALLERY ♡</h1>
+
+        <p class="intro">
+            A collection of beautiful memories with the people I love.
+        </p>
+
+
+        <!-- MY FRIENDS -->
+        <section>
+
+            <h2>♡ My Friends ♡</h2>
+
+            <div class="photo-gallery">
+                <img src="kawan 1.jpeg" alt="Friends Picture ">
+                <img src="kawan 2.jpeg" alt="Friends Picture ">
+                <img src="kawan 3.jpeg" alt="Friends Picture ">
+                <img src="kawan 4.jpeg" alt="Friends Picture ">
+                <img src="kawan 5.jpeg" alt="Friends Picture ">
+                <img src="kawan 6.jpeg" alt="Friends Picture ">
+            </div>
+
+            <p style="text-align: center;">
+                Beautiful memories and unforgettable moments with my friends.
+            </p>
+
+
+            <!-- FRIENDS VIDEO -->
+            <details style="
+                background-color: #f8e3e8;
+                border: 2px dashed #d5a0ad;
+                border-radius: 15px;
+                padding: 20px;
+                margin: 25px auto;
+                text-align: center;
+            ">
+
+                <summary style="
+                    display: inline-block;
+                    cursor: pointer;
+                    background-color: #fff7f8;
+                    color: #914e63;
+                    border: 2px solid #c98b9d;
+                    border-radius: 12px;
+                    padding: 15px 30px;
+                    font-weight: bold;
+                    list-style: none;
+                    box-shadow: 3px 4px 8px rgba(100,50,60,0.2);
+                ">
+                    ♡ WATCH FRIENDS VIDEO ♡
+                </summary>
+
+                <video controls style="
+                    display: block;
+                    width: 100%;
+                    max-width: 650px;
+                    aspect-ratio: 16 / 9;
+                    margin: 20px auto 0;
+                    background-color: black;
+                    border: 3px solid #e2bdc6;
+                    border-radius: 10px;
+                ">
+                    <source src="video kawan.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+            </details>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- MY FAMILY -->
+        <section>
+
+            <h2>♡ My Family ♡</h2>
+
+            <div class="photo-gallery">
+                <img src="FamilyAyah.jpeg" alt="Family Picture ">
+                <img src="keluarga 2.jpeg" alt="Family Picture ">
+                <img src="keluarga 3.jpeg" alt="Family Picture ">
+                <img src="keluarga 4.jpeg" alt="Family Picture ">
+                <img src="keluarga 5.jpeg" alt="Family Picture ">
+                <img src="keluarga 6.jpeg" alt="Family Picture ">
+            </div>
+
+            <p style="text-align: center;">
+                My family is my greatest blessing and my source of happiness.
+            </p>
+
+
+            <!-- FAMILY VIDEO -->
+            <details style="
+                background-color: #f8e3e8;
+                border: 2px dashed #d5a0ad;
+                border-radius: 15px;
+                padding: 20px;
+                margin: 25px auto;
+                text-align: center;
+            ">
+
+                <summary style="
+                    display: inline-block;
+                    cursor: pointer;
+                    background-color: #fff7f8;
+                    color: #914e63;
+                    border: 2px solid #c98b9d;
+                    border-radius: 12px;
+                    padding: 15px 30px;
+                    font-weight: bold;
+                    list-style: none;
+                    box-shadow: 3px 4px 8px rgba(100,50,60,0.2);
+                ">
+                    ♡ WATCH FAMILY VIDEO ♡
+                </summary>
+
+                <video controls style="
+                    display: block;
+                    width: 100%;
+                    max-width: 650px;
+                    aspect-ratio: 16 / 9;
+                    margin: 20px auto 0;
+                    background-color: black;
+                    border: 3px solid #e2bdc6;
+                    border-radius: 10px;
+                ">
+                    <source src="video family.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nur Izzah Athirah | IMD318 Project</p>
+    </footer>
+
+</body>
+</html>

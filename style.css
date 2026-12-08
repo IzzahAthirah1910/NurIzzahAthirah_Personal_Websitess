@@ -1,0 +1,238 @@
+/* GENERAL STYLE */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Georgia, serif;
+    background-color: #f5eee0;
+    background-image: radial-gradient(#b7a69a 1.5px, transparent 1.5px);
+    background-size: 25px 25px;
+    color: #593b43;
+}
+
+/* HEADER */
+header {
+    max-width: 900px;
+    margin: auto;
+    background-color: #762e46;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border: 8px double #e6b8bd;
+    border-radius: 20px 20px 0 0;
+}
+
+header h2 {
+    font-family: cursive;
+    font-size: 38px;
+    margin: 5px;
+}
+
+header p {
+    letter-spacing: 3px;
+}
+
+/* NAVIGATION BAR */
+nav {
+    max-width: 900px;
+    margin: 15px auto;
+    padding: 15px;
+    text-align: center;
+    background: linear-gradient(
+        90deg,
+        #d9a6ad,
+        #f4d5d4,
+        #c58c9b,
+        #f4d5d4,
+        #d9a6ad
+    );
+    border-radius: 12px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #762e46;
+    color: white;
+    text-decoration: none;
+    padding: 12px 17px;
+    margin: 4px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #b56b80;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background-color: #fff0ed;
+    border: 8px double #e5bfc0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* MAIN HEADING */
+main h1 {
+    color: #762e46;
+    font-family: cursive;
+    font-size: 40px;
+}
+
+main h2 {
+    color: #8c4c5c;
+    font-family: Georgia, serif;
+    margin-top: 30px;
+}
+
+/* INTRODUCTION */
+.intro {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* FOUR PICTURE GALLERY */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.photo-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 8px solid white;
+    box-shadow: 3px 3px 10px #b88c91;
+    padding: 5px;
+    background-color: #f5d6d6;
+    box-sizing: border-box;
+    transform: rotate(-2deg);
+}
+
+.photo-gallery img:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+/* INFORMATION SECTIONS */
+section {
+    background-color: #fbe2e0;
+    padding: 20px;
+    margin: 25px 0;
+    border: 2px dashed #c58c9b;
+    border-radius: 15px;
+}
+
+section p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* DIVIDER */
+hr {
+    border: none;
+    border-top: 2px dashed #c58c9b;
+    margin: 30px 0;
+}
+
+/* FOOTER */
+footer {
+    max-width: 900px;
+    margin: 15px auto;
+    background-color: #762e46;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* SMALL SCREEN */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+    .photo-gallery {
+        gap: 12px;
+    }
+
+    .photo-gallery img {
+        height: 170px;
+    }
+
+    header h2 {
+    font-size: 38px;
+    font-weight: normal;
+}
+
+
+
+/* VIDEO CONTAINER */
+.video-box {
+    background-color: #f8e3e8;
+    border: 2px dashed #d5a0ad;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 25px auto;
+    width: 80%;
+    text-align: center;
+}
+
+/* VIDEO BUTTON */
+.video-box summary {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    cursor: pointer;
+    color: #914e63;
+    background-color: #fff7f8;
+    border: 2px solid #c98b9d;
+    border-radius: 12px;
+    padding: 15px 30px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    list-style: none;
+    box-shadow: 3px 4px 8px rgba(100, 50, 60, 0.2);
+    transition: 0.3s;
+}
+
+/* REMOVE DEFAULT ARROW */
+.video-box summary::-webkit-details-marker {
+    display: none;
+}
+
+/* HOVER EFFECT */
+.video-box summary:hover {
+    background-color: #914e63;
+    color: white;
+}
+
+/* VIDEO DISPLAY */
+.video-box video {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    margin: 20px auto 0;
+    background-color: black;
+    border: 3px solid #e2bdc6;
+    border-radius: 10px;
+}
+
+}
